@@ -1,0 +1,55 @@
+<div class="app-container">
+  <header class="app-header">
+    <h1>{{ title }}</h1>
+    <p class="tagline">Secure Online Banking Portal</p>
+  </header>
+
+  <main class="app-main">
+    <section class="login-card">
+      <h2>Sign In</h2>
+      <p class="login-description">Access your accounts securely using your BofA credentials.</p>
+
+      <div class="form-fields">
+        <bofa-form-field
+          label="Online ID"
+          placeholder="Enter your Online ID"
+          [required]="true"
+          [value]="username"
+          (valueChange)="username = $event"
+          [errorMessage]="usernameError"
+          hint="Your Online ID is case-sensitive">
+        </bofa-form-field>
+
+        <bofa-form-field
+          label="Passcode"
+          placeholder="Enter your passcode"
+          type="password"
+          [required]="true"
+          [value]="password"
+          (valueChange)="password = $event"
+          [errorMessage]="passwordError">
+        </bofa-form-field>
+      </div>
+
+      <div class="form-actions">
+        <bofa-button variant="primary" [fullWidth]="true" (clicked)="onLogin()">
+          Sign In
+        </bofa-button>
+
+        <bofa-button variant="text" [fullWidth]="true">
+          Forgot ID/Passcode?
+        </bofa-button>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <h2>Quick Actions</h2>
+      <div class="button-showcase">
+        <bofa-button variant="primary">Transfer Funds</bofa-button>
+        <bofa-button variant="secondary">Pay Bills</bofa-button>
+        <bofa-button variant="secondary">View Statements</bofa-button>
+        <bofa-button variant="text" size="small">Need Help?</bofa-button>
+      </div>
+    </section>
+  </main>
+</div>

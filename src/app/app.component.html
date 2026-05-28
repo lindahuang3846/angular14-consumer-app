@@ -1,0 +1,26 @@
+<div class="container">
+  <h1>Angular 14 Consumer App</h1>
+  <p class="subtitle">This app demonstrates consuming the <code>my-ui-components</code> library as a downstream dependency.</p>
+
+  <div class="card-grid">
+    <ui-card
+      title="Getting Started"
+      subtitle="Welcome to Angular 14"
+      imageUrl="https://angular.io/assets/images/logos/angular/angular.svg">
+      <p>This card is rendered using the <strong>CardComponent</strong> from the <code>my-ui-components</code> library.</p>
+    </ui-card>
+
+    <ui-card
+      title="Reusable Components"
+      subtitle="Build once, use everywhere">
+      <p>The component library provides UI building blocks that can be shared across multiple Angular applications.</p>
+    </ui-card>
+
+    <ui-card
+      title="Easy Integration"
+      subtitle="Install via npm"
+      [elevated]="false">
+      <p>Simply install the library from GitHub and import <code>MyUiComponentsModule</code> in your app module.</p>
+    </ui-card>
+  </div>
+</div>

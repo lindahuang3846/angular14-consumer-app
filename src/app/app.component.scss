@@ -36,12 +36,11 @@ code {
 }
 
 // ============================================================================
-// LEGACY ANGULAR MATERIAL SCSS OVERRIDES (component-scoped)
-// These target pre-MDC internal class names and will break in v15+ migration.
+// MDC-BASED ANGULAR MATERIAL SCSS OVERRIDES (v15+, component-scoped)
 // ============================================================================
 
-// Legacy MatCard internal DOM overrides
-::ng-deep .mat-card {
+// MDC MatCard overrides
+::ng-deep .mat-mdc-card {
   transition: box-shadow 0.3s ease;
   border-radius: 8px;
 
@@ -49,61 +48,53 @@ code {
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
   }
 
-  .mat-card-header-text {
-    margin: 0;
-  }
-
-  .mat-card-title {
+  .mat-mdc-card-title {
     font-size: 1.25rem;
     margin-bottom: 4px;
   }
 
-  .mat-card-subtitle {
+  .mat-mdc-card-subtitle {
     font-size: 0.9rem;
     color: #757575;
   }
 
-  .mat-card-content {
+  .mat-mdc-card-content {
     padding-top: 16px;
   }
 
-  .mat-card-actions {
+  .mat-mdc-card-actions {
     padding: 8px 0;
 
-    .mat-button,
-    .mat-raised-button,
-    .mat-flat-button {
+    .mat-mdc-button,
+    .mat-mdc-raised-button,
+    .mat-mdc-unelevated-button {
       margin-right: 8px;
     }
   }
 }
 
-// Legacy form-field overrides within this component
-::ng-deep .mat-form-field-appearance-outline {
-  .mat-form-field-wrapper {
+// MDC form-field overrides within this component
+::ng-deep .mat-mdc-form-field {
+  .mat-mdc-text-field-wrapper {
     margin: 0;
   }
 
-  .mat-form-field-flex {
+  .mat-mdc-form-field-flex {
     padding: 0 12px;
   }
 
-  .mat-form-field-outline-start {
+  .mdc-notched-outline__leading {
     border-radius: 8px 0 0 8px;
   }
 
-  .mat-form-field-outline-end {
+  .mdc-notched-outline__trailing {
     border-radius: 0 8px 8px 0;
   }
 }
 
-// Legacy chip list overrides
-::ng-deep .mat-chip-list {
-  .mat-chip-list-wrapper {
-    margin: 0;
-  }
-
-  .mat-standard-chip {
+// MDC chip set overrides
+::ng-deep .mat-mdc-chip-set {
+  .mat-mdc-chip {
     min-height: 28px;
     font-size: 12px;
   }

@@ -1,0 +1,144 @@
+@import '@angular/material/theming';
+
+@include mat-core();
+
+$app-primary: mat-palette($mat-indigo);
+$app-accent: mat-palette($mat-pink, A200, A100, A400);
+$app-warn: mat-palette($mat-red);
+$app-theme: mat-light-theme($app-primary, $app-accent, $app-warn);
+
+@include angular-material-theme($app-theme);
+
+// Global styles
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Roboto, 'Helvetica Neue', sans-serif;
+}
+
+// ============================================================================
+// LEGACY ANGULAR MATERIAL SCSS OVERRIDES
+// These target pre-MDC internal class names and will break in v15+ migration.
+// ============================================================================
+
+// Legacy toolbar overrides - .mat-toolbar is restructured in MDC
+.mat-toolbar {
+  font-size: 16px;
+  letter-spacing: 0.5px;
+
+  .mat-toolbar-row {
+    height: 56px;
+  }
+}
+
+// Legacy sidenav overrides
+.mat-drawer-container {
+  background-color: #fafafa;
+}
+
+.mat-drawer {
+  border-right: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+// Legacy table overrides - completely rewritten in MDC
+.mat-table {
+  width: 100%;
+
+  .mat-header-row {
+    background-color: #f5f5f5;
+  }
+
+  .mat-header-cell {
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.87);
+  }
+
+  .mat-row:hover {
+    background-color: #eeeeee;
+  }
+
+  .mat-cell {
+    padding: 12px 16px;
+  }
+}
+
+// Legacy dialog overrides
+.mat-dialog-container {
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.mat-dialog-title {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+// Legacy select overrides
+.mat-select-panel {
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+
+  .mat-option {
+    height: 40px;
+    font-size: 14px;
+  }
+
+  .mat-option.mat-selected:not(.mat-option-multiple) {
+    background-color: rgba(63, 81, 181, 0.08);
+  }
+}
+
+// Legacy chip overrides
+.mat-chip-list-wrapper {
+  gap: 8px;
+
+  .mat-chip {
+    border-radius: 16px;
+    font-size: 13px;
+  }
+
+  .mat-chip-remove {
+    opacity: 0.6;
+  }
+}
+
+// Legacy snackbar overrides
+.mat-snack-bar-container {
+  border-radius: 8px;
+  margin: 16px;
+}
+
+// Legacy tab overrides
+.mat-tab-group {
+  .mat-tab-header {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  }
+
+  .mat-tab-label {
+    font-weight: 500;
+    opacity: 0.8;
+    min-width: 120px;
+  }
+
+  .mat-tab-label-active {
+    opacity: 1;
+  }
+
+  .mat-ink-bar {
+    height: 3px;
+    background-color: #3f51b5;
+  }
+}
+
+// Legacy paginator overrides
+.mat-paginator {
+  .mat-paginator-container {
+    padding: 8px 16px;
+    min-height: 48px;
+  }
+
+  .mat-paginator-page-size-select {
+    margin: 0 8px;
+  }
+}
